@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Light - Empowering the Future</title>
+  <link rel="stylesheet" href="ai.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">AI<span>Light</span></div>
+      <ul class="menu">
+        <li><a href="tool.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  <div class="overlay"></div>
+
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Illuminate Your <span>Intelligence</span></h1>
+      <p>Building smart AI solutions that bring your ideas to light.</p>
+      <a href="services.html" class="btn">Explore Tools</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 AI Light. Designed by You.</p>
+  </footer>
+
+  <script>
+    // Smooth text glow animation
+    document.addEventListener("mousemove", e => {
+      const glow = document.querySelector(".hero");
+      glow.style.backgroundPositionX = e.pageX / 10 + "px";
+      glow.style.backgroundPositionY = e.pageY / 10 + "px";
+    });
+  </script>
+  <form action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST">
+    <script>
+        // Fade in effect when page loads
+        document.body.style.opacity = 0;
+        window.addEventListener("load", () => {
+          document.body.style.transition = "opacity 1s ease";
+          document.body.style.opacity = 1;
+        });
+      </script>
+      <script>
+        // Fade-in animation on scroll
+        const faders = document.querySelectorAll('.fade-in');
+      
+        const appearOptions = { threshold: 0.2 };
+      
+        const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('show');
+            observer.unobserve(entry.target);
+          });
+        }, appearOptions);
+      
+        faders.forEach(fader => appearOnScroll.observe(fader));
+      </script>
+      
+      
+</body>
+</html>
